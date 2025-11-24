@@ -1,16 +1,28 @@
-# React + Vite
+https://react-js-project-build-pexels-com-c.vercel.app/
+<img width="1920" height="2012" alt="screencapture-localhost-5174-2025-11-24-14_19_11" src="https://github.com/user-attachments/assets/c1b3ba5c-373e-4392-874c-0d1ba15693af" />
+# React Pexels Image Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple yet powerful React web application that lets users browse and search for stunning free stock photos. Built with React, the Pexels API, and styled for responsive display.
 
-Currently, two official plugins are available:
+## 🔍 Features
+- Search for images by keyword via the Pexels API.  
+- View a curated feed of images on initial load.  
+- Load more results / pagination.  
+- Clean, responsive UI for desktop and mobile.  
+- (Optional) Theme toggle (light/dark).  
+- (Optional) Click to view/download an image or view photographer info.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 💻 Technologies Used
+- React (functional components + hooks)  
+- Axios or fetch for API calls  
+- CSS (or Sass/Styled-Components) for styling  
+- Pexels API for images  
+- Deployed to Vercel (or your chosen platform)  
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites  
+- Node.js (v14+ recommended)  
+- npm or yarn  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
